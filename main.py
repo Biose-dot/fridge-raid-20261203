@@ -1,5 +1,6 @@
 import os
 
+# Resep terpilih: satu wajan, hangat dan gurih, dengan langkah jelas — jumlah dan waktu yang tepat.
 ENTRY = """One-Pan Cheesy Egg Toast — The 8-Minute Dorm Hero
 
 Serves 1 • 10 minutes • ~29 g protein
